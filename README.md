@@ -44,7 +44,7 @@ Deployed on [Vercel](https://vercel.com) via GitHub integration.
 
 ## 👨‍💻 Developer
 Built by **Giftsteve** — Freelance Web Developer
-- GitHub: [@giftsteve](https://github.com/giftsteve)
+- GitHub: [@giftsteve2006-sys](https://github.com/giftsteve2006-sys)
 - Fiverr: Available for hire
 
 ## 📄 License
